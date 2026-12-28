@@ -2,7 +2,7 @@
 
 # aqbt-eval
 
-**回测评估与统计检验工具包：不再用“8 个窗口的夏普均值”折磨自己的策略判断**
+**回测评估与统计检验工具包**
 
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
 [![Version](https://img.shields.io/badge/version-0.1.0-blue)]()
